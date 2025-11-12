@@ -1,0 +1,91 @@
+[
+  {
+    "ContainingType": "PromptApi.Controllers.PromptsController",
+    "Method": "GetAll",
+    "RelativePath": "api/Prompts",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "PromptApi.Controllers.PromptsController",
+    "Method": "Create",
+    "RelativePath": "api/Prompts",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "prompt",
+        "Type": "PromptApi.Models.Prompt",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "PromptApi.Controllers.PromptsController",
+    "Method": "GetById",
+    "RelativePath": "api/Prompts/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "PromptApi.Controllers.PromptsController",
+    "Method": "Update",
+    "RelativePath": "api/Prompts/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "prompt",
+        "Type": "PromptApi.Models.Prompt",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "PromptApi.Controllers.PromptsController",
+    "Method": "Delete",
+    "RelativePath": "api/Prompts/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "PromptApi.Controllers.PromptsController",
+    "Method": "DbCheck",
+    "RelativePath": "api/Prompts/db-check",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]
